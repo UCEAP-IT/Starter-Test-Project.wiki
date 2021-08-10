@@ -2,6 +2,8 @@ Welcome!
 
 We use Pantheon as our host provider. This codebase has been forked from the pantheon-systems/drops-8 project.
 
+We would like you to work through two tasks at your convenience.  Once complete, please let the HR coordinator know.
+
 Please fork this repo into your own git repository.
 
 Install and set up the Drupal instance.
