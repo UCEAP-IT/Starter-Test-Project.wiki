@@ -11,3 +11,5 @@ Install and set up the Drupal instance.
 Please complete the following two tasks, not using any contributed modules:
 - On the login screen, add a banner that be updated in site by content editors.
 - Modify the login form to use email rather than username for logging in.
+
+For examples of these items, please refer to our Starter Test Project on Pantheon: https://dev-uceap-starter.pantheonsite.io/
